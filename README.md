@@ -66,7 +66,7 @@ Builds the app for production to the `build` folder.
 ```
 src/
  ├── components/   # Reusable UI components
- ├── pages/        # Page components (e.g., SettingsPage)
+ ├── settings/     # Page components
  ├── tests/        # Unit tests
  ├── App.tsx       # Main app component
  └── index.tsx     # Entry point
